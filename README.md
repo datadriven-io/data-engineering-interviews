@@ -20,7 +20,7 @@
 - facilitate interview preparation for data professionals
 - help aspiring data engineers and scientists to break into industry
 
-Find full list of questions <a href="https://www.data-engineering-interviews.org/questions/" target="_blank">here</a>.
+Find full list of questions <a href="https://www.data-engineering-interviews.org/questions/" target="_blank">here</a>. To practice hands-on, <a href="https://datadriven.io/" target="_blank">DataDriven</a> offers free runnable data engineering interview questions.
 
 ## Contribution
 
